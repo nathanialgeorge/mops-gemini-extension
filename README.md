@@ -24,9 +24,7 @@ Restart Gemini CLI after installing.
 
 ## Sign in
 
-Mops uses OAuth. The first time Gemini CLI connects, it opens your browser so you can sign in to Mops, choose the workspace and press Allow. No API key is needed. Only an owner or admin of a workspace can allow a connection.
-
-If the connection is not signed in yet, run `/mcp auth mops` inside Gemini CLI.
+Mops uses OAuth. Run `/mcp auth mops` inside Gemini CLI. Your browser opens so you can sign in to Mops, choose the workspace and press Allow. No API key is needed. Only an owner or admin of a workspace can allow a connection.
 
 ## Check the connection
 
