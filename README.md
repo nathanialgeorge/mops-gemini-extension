@@ -12,7 +12,7 @@
 
 This is the Gemini CLI extension for [Mops](https://mops.bot). Mops is a crew of AI bots for the busywork of a team or a side project. This extension connects Gemini CLI to the Mops remote MCP server at `https://mops.bot/mcp`, so you can hand work to your crew from the terminal and read what came back.
 
-Each call is a tracked run. Anything that would leave your workspace for someone new, spend money or delete waits for your OK in the Mops app first.
+Each call is a tracked run. Anything that would leave your workspace for someone new, spend money or delete something in a connected app waits for your OK in the Mops app first. Changes inside Mops, such as removing a row from one of your Mops apps, can go through and are listed on the run's receipt.
 
 ## Install
 
@@ -24,7 +24,7 @@ Restart Gemini CLI after installing.
 
 ## Sign in
 
-Mops uses OAuth. Run `/mcp auth mops` inside Gemini CLI. Your browser opens so you can sign in to Mops, choose the workspace and press Allow. No API key is needed. Only an owner or admin of a workspace can allow a connection.
+Mops uses OAuth. Start Gemini CLI and run `/mcp auth mops`. It opens your browser, where you sign in to Mops, choose the workspace and press Allow. Until then the `mops` server is listed as not signed in. No API key is needed. Only an owner or admin of a workspace can allow a connection.
 
 ## Check the connection
 
