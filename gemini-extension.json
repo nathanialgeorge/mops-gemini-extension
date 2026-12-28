@@ -1,7 +1,7 @@
 {
   "name": "mops",
   "version": "1.0.0",
-  "description": "Mops AI crew: chat, tasks, routines, files, email and connected apps over remote MCP with OAuth.",
+  "description": "Hand work to your Mops crew from any AI app. Risky actions are held for your OK.",
   "mcpServers": {
     "mops": {
       "httpUrl": "https://mops.bot/mcp"
